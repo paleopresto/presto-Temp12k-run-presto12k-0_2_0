@@ -1,0 +1,22 @@
+{
+  "title": "Presto12k-MultiMethod: multi-method reconstruction of Holocene global mean surface temperature from the Presto12k compilation (version 0.2.0)",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "McKay, Nicholas P.",
+      "affiliation": "School of Earth and Sustainability, Northern Arizona University"
+    },
+    {
+      "name": "Edge, David C.",
+      "affiliation": "School of Earth and Sustainability, Northern Arizona University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "description": "<p>Presto12k-MultiMethod, an ensemble reconstruction of Holocene global mean surface temperature with the five methods of the Temperature 12k multi-method reconstruction (Kaufman et al., 2020), run on the Presto platform from version 0.2.0 of the Presto12k compilation (LiPDverse export 2026-11-17b). The repository holds the configuration, the containerized workflow and the outputs, and reproduces the reconstruction.</p><p>The reconstruction outputs are released under CC BY 4.0; the code is under the repository's MIT license. These files accompany McKay et al., Presto: open, interactive and reproducible paleoclimate reconstructions (submitted to Climate of the Past).</p>",
+  "keywords": [
+    "paleoclimate",
+    "reconstruction",
+    "Presto",
+    "LiPDverse"
+  ]
+}
